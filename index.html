@@ -9,7 +9,7 @@
 </head>
 <body>
   <main class="page">
-    <section class="card" id="card" aria-live="polite">
+    <section class="card">
       <div class="card__content" id="question-view">
         <p class="card__eyebrow">Tem um minutinho?</p>
         <h1 class="card__title">Quer sair comigo?</h1>
@@ -28,9 +28,55 @@
         </div>
       </div>
 
+      <div class="card__content step" id="yes-view" hidden>
+        <h2 class="card__title" tabindex="-1">Sabia que você ia dizer sim! 💕</h2>
+        <button type="button" class="btn btn--yes" id="continue-yes">Continuar</button>
+      </div>
+
+      <form id="invitation-form" hidden>
+        <div class="card__content step" id="date-view" hidden>
+          <h2 class="card__title" tabindex="-1">Qual dia?</h2>
+          <div class="calendar">
+            <div class="calendar__nav">
+              <button type="button" class="calendar__arrow" id="previous-month" aria-label="Mês anterior">‹</button>
+              <p id="calendar-month" aria-live="polite"></p>
+              <button type="button" class="calendar__arrow" id="next-month" aria-label="Próximo mês">›</button>
+            </div>
+            <div class="calendar__grid calendar__weekdays" aria-hidden="true">
+              <span>Dom</span><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span>
+            </div>
+            <div class="calendar__grid" id="calendar-days" role="group" aria-labelledby="calendar-month"></div>
+          </div>
+          <p class="step__feedback" id="date-feedback" role="status"></p>
+          <button type="button" class="btn btn--yes" id="continue-date" hidden>Continuar</button>
+        </div>
+
+        <div class="card__content step" id="place-view" hidden>
+          <h2 class="card__title" id="place-title" tabindex="-1">Onde você acha que eu te levaria?</h2>
+          <div class="place-options" id="place-options" role="radiogroup" aria-labelledby="place-title">
+            <label><input type="radio" name="place" value="Japa"><span>Japa</span></label>
+            <label><input type="radio" name="place" value="Hambúrguer"><span>Hambúrguer</span></label>
+            <label><input type="radio" name="place" value="Pizza"><span>Pizza</span></label>
+            <label><input type="radio" name="place" value="Sorvete"><span>Sorvete</span></label>
+            <label><input type="radio" name="place" value="Barzinho"><span>Barzinho</span></label>
+            <label><input type="radio" name="place" value="Cinema"><span>Cinema</span></label>
+            <label><input type="radio" name="place" value="Restaurante"><span>Restaurante</span></label>
+          </div>
+          <p class="step__feedback" id="place-feedback" role="status"></p>
+          <button type="button" class="btn btn--yes" id="continue-place" hidden>Continuar</button>
+        </div>
+
+        <div class="card__content step" id="review-view" hidden>
+          <h2 class="card__title" tabindex="-1">Combinado?</h2>
+          <p class="step__feedback" id="answer-summary"></p>
+          <button type="submit" class="btn btn--yes" id="submit-invitation">Enviar</button>
+          <p class="step__status" id="send-status" role="status"></p>
+        </div>
+      </form>
+
       <div class="card__success" id="success-view" hidden>
         <div class="success-icon" aria-hidden="true">✓</div>
-        <p class="success-label">confirmado</p>
+        <h2 class="success-label" tabindex="-1">confirmado</h2>
         <p class="success-message">Mal posso esperar! 🎉</p>
       </div>
     </section>
