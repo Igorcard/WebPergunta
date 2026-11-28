@@ -54,13 +54,34 @@
         <div class="card__content step" id="place-view" hidden>
           <h2 class="card__title" id="place-title" tabindex="-1">Onde você acha que eu te levaria?</h2>
           <div class="place-options" id="place-options" role="radiogroup" aria-labelledby="place-title">
-            <label><input type="radio" name="place" value="Japa"><span>Japa</span></label>
-            <label><input type="radio" name="place" value="Hambúrguer"><span>Hambúrguer</span></label>
-            <label><input type="radio" name="place" value="Pizza"><span>Pizza</span></label>
-            <label><input type="radio" name="place" value="Sorvete"><span>Sorvete</span></label>
-            <label><input type="radio" name="place" value="Barzinho"><span>Barzinho</span></label>
-            <label><input type="radio" name="place" value="Cinema"><span>Cinema</span></label>
-            <label><input type="radio" name="place" value="Restaurante"><span>Restaurante</span></label>
+            <label>
+              <input type="radio" name="place" value="Japa">
+              <span><span aria-hidden="true">🍣</span> Japa</span>
+            </label>
+            <label>
+              <input type="radio" name="place" value="Hambúrguer">
+              <span><span aria-hidden="true">🍔</span> Hambúrguer</span>
+            </label>
+            <label>
+              <input type="radio" name="place" value="Pizza">
+              <span><span aria-hidden="true">🍕</span> Pizza</span>
+            </label>
+            <label>
+              <input type="radio" name="place" value="Sorvete">
+              <span><span aria-hidden="true">🍦</span> Sorvete</span>
+            </label>
+            <label>
+              <input type="radio" name="place" value="Barzinho">
+              <span><span aria-hidden="true">🍻</span> Barzinho</span>
+            </label>
+            <label>
+              <input type="radio" name="place" value="Cinema">
+              <span><span aria-hidden="true">🍿</span> Cinema</span>
+            </label>
+            <label>
+              <input type="radio" name="place" value="Restaurante">
+              <span><span aria-hidden="true">🍽️</span> Restaurante</span>
+            </label>
           </div>
           <p class="step__feedback" id="place-feedback" role="status"></p>
           <button type="button" class="btn btn--yes" id="continue-place" hidden>Continuar</button>

@@ -200,7 +200,7 @@ body {
 
 .calendar__arrow,
 .calendar__day,
-.place-options span {
+.place-options label > span {
   padding: 0.35rem;
   border: 1px solid transparent;
   border-radius: var(--radius-btn);
@@ -230,7 +230,7 @@ body {
 }
 
 .calendar button:not(:disabled):hover,
-.place-options label:hover span {
+.place-options label:hover > span {
   border-color: var(--color-yes);
 }
 
@@ -264,11 +264,13 @@ body {
   clip-path: inset(50%);
 }
 
-.place-options span {
-  display: grid;
+.place-options label > span {
+  display: flex;
   min-height: 2.75rem;
   padding-inline: 0.875rem;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
 }
 
 @media (max-width: 380px) {
